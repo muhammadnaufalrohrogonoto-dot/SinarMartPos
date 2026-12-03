@@ -1,0 +1,10 @@
+
+# NetBeans build files
+/build/
+/dist/
+
+# Java compiled files
+*.class
+
+# IDE temporary files
+/nbproject/private/
