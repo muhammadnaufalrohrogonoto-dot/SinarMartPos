@@ -1,0 +1,24 @@
+====================================
+             SINAR MART             
+       TOKO KEBUTUHAN SEHARI-HARI    
+====================================
+No. Transaksi : TRX-20261203-0001
+Tanggal       : 03-12-2026 11:57:03
+------------------------------------
+DAFTAR BELANJA
+------------------------------------
+Minyak Goreng
+1 x Rp18.000,00 = Rp18.000,00
+
+------------------------------------
+Subtotal      : Rp18.000,00
+Diskon        : Rp0,00
+TOTAL         : Rp18.000,00
+------------------------------------
+Metode Bayar  : Tunai
+Jumlah Bayar  : Rp20.000,00
+Kembalian     : Rp2.000,00
+====================================
+       TERIMA KASIH TELAH BELANJA    
+          SELAMAT DATANG KEMBALI     
+====================================

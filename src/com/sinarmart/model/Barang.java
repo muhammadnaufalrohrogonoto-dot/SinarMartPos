@@ -1,6 +1,9 @@
+
 package com.sinarmart.model;
 
-public class Barang {
+public class Barang implements java.io.Serializable {
+
+    private static final long serialVersionUID = 1L;
 
     private String kode;
     private String nama;
@@ -46,7 +49,6 @@ public class Barang {
                 "Stok barang tidak mencukupi!"
             );
         }
-
         stok -= jumlah;
     }
 
@@ -56,7 +58,6 @@ public class Barang {
                 "Jumlah stok harus lebih dari 0!"
             );
         }
-
         stok += jumlah;
     }
 
@@ -68,6 +69,36 @@ public class Barang {
         aktif = false;
     }
 
+    // SETTER
+    public void setNama(String nama) {
+        this.nama = nama;
+    }
+
+    public void setKategori(String kategori) {
+        this.kategori = kategori;
+    }
+
+    public void setSatuan(String satuan) {
+        this.satuan = satuan;
+    }
+
+    public void setHargaBeli(double hargaBeli) {
+        this.hargaBeli = hargaBeli;
+    }
+
+    public void setHargaJual(double hargaJual) {
+        this.hargaJual = hargaJual;
+    }
+
+    public void setStok(int stok) {
+        this.stok = stok;
+    }
+
+    public void setStokMinimum(int stokMinimum) {
+        this.stokMinimum = stokMinimum;
+    }
+
+    // GETTER
     public String getKode() {
         return kode;
     }
@@ -102,5 +133,10 @@ public class Barang {
 
     public boolean isAktif() {
         return aktif;
+    }
+    
+    @Override
+    public String toString() {
+    return kode + " - " + nama;
     }
 }

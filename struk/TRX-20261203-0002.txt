@@ -1,0 +1,24 @@
+====================================
+             SINAR MART             
+       TOKO KEBUTUHAN SEHARI-HARI    
+====================================
+No. Transaksi : TRX-20261203-0002
+Tanggal       : 03-12-2026 11:58:47
+------------------------------------
+DAFTAR BELANJA
+------------------------------------
+Mie Instan
+1 x Rp3.500,00 = Rp3.500,00
+
+------------------------------------
+Subtotal      : Rp3.500,00
+Diskon        : Rp0,00
+TOTAL         : Rp3.500,00
+------------------------------------
+Metode Bayar  : QRIS
+Jumlah Bayar  : Rp3.500,00
+Referensi     : 5.000
+====================================
+       TERIMA KASIH TELAH BELANJA    
+          SELAMAT DATANG KEMBALI     
+====================================

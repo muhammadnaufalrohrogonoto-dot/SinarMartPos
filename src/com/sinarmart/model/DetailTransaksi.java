@@ -1,6 +1,11 @@
+
 package com.sinarmart.model;
 
-public class DetailTransaksi {
+import java.io.Serializable;
+
+public class DetailTransaksi implements Serializable {
+
+    private static final long serialVersionUID = 1L;
 
     private Barang barang;
     private int jumlah;
